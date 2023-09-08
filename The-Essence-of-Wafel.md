@@ -53,7 +53,7 @@ Wafel 主要有以下几个常用功能键：<br>
 4. 控制智能选重词: <br>
 `/addsmart 添加智能词` <br>
 `/delsmart 删除智能词` <br>
-`/smart 智能词典的载入、清空、导入与导出` <br>
+`/smart    智能词典的载入、清空、导入与导出` <br>
 [[具体智能词使用说明 | Smart Phrases]] <br>
 5. 自定义宏(macros), 可预设Linux/MacOS终端命令，且可传入参数，例入在MacOS 中, 预设 `/bing` 为：<br>
 `open -a safari https://www.bing.com/search?q="$*" `<br>
