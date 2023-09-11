@@ -25,10 +25,9 @@
 
 ### Android
 
-- [同文輸入法·Trime](https://github.com/osfans/trime)
-此repo中可直接部署的版号如下（主要因其librime版本升至1.8.5): <br>
-①trime-3.2.13-debug 主要bug为：1.在termux中，一下空格会连出两下空格；2.剪贴板需要手动刷新才能出现历史记录；另有缺点是老版本（3.2.2-3.2.7）的皮肤不可用。<br>
-➁trime-3.2.14-debug 修复上述问题与缺点，但新bug是Wafel中的 “/”功能除特殊符号可打外其他都不可用。
+- [同文輸入法·Trime](https://github.com/osfans/trime) <br>
+截至2023年09月11日，推薦使用trime-3.2.14-debug， 其librime版本爲1.8.5。且此版本可直接使用3.2.2-3.2.13的皮膚主題文件。
+
 ### iOS
 
 - [倉輸入法·Hamster](https://github.com/imfuxiao/hamster)
