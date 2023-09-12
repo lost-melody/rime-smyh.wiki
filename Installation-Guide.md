@@ -26,7 +26,8 @@
 ### Android
 
 - [同文輸入法·Trime](https://github.com/osfans/trime) <br>
-截至2023年09月11日，推薦使用trime-3.2.14-debug， 其librime版本爲1.8.5。且此版本可直接使用3.2.2-3.2.13的皮膚主題文件。
+截至2023年09月11日，推薦使用trime-3.2.14-debug， 其librime版本爲1.8.5。且此版本可直接使用3.2.2-3.2.13的皮膚主題文件。<br>
+[同文皮膚主題trime.yaml詳解](https://github.com/osfans/trime/wiki/trime.yaml)
 
 ### iOS
 
