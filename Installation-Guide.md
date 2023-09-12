@@ -14,8 +14,8 @@
 
 ### OS X
 
-- [鼠鬚管·Squirrel](https://github.com/rime/squirrel)
-
+- [鼠鬚管·Squirrel](https://github.com/rime/squirrel) <br>
+[自訂配色主題，生成代碼的小工具：Rime 西米 for Squirrel](https://gjrobert.github.io/Rime-See-Me-squirrel/)
 ### Linux
 
 - [IBus](https://github.com/ibus/ibus) 輸入法框架:
